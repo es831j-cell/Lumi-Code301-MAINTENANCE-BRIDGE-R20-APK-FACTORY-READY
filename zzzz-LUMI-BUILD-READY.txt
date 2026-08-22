@@ -1,0 +1,8 @@
+LUMI CODE301 BUILD READY
+Base: Code300 R19.1
+Patch: Maintenance Bridge R20
+Version code: 301
+Version name: 4.0.54-maintenance-bridge-r20
+Build target: APK Factory / GitHub Actions
+Primary fix: OpenAI maintenance tool exposure + Guardian bridge follow-up routing + live bridge status tool
+Secondary UI fix: larger Stop Listening and menu/action touch targets
